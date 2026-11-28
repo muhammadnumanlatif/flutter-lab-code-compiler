@@ -5,7 +5,7 @@
   <tr>
     <td align="center" bgcolor="#0F172A" style="padding: 24px 40px; border-radius: 16px;">
       <a href="https://flutter-lab.com">
-        <img src="flutter-lab-light-logo.png" alt="Flutter Lab Logo" width="220" />
+        <img src="assets/images/flutter-lab-light-logo.png" alt="Flutter Lab Logo" width="220" />
       </a>
     </td>
   </tr>
@@ -86,7 +86,7 @@ lib/
 │   ├── snippets/                         # Local history & Wandbox permalink sharing
 │   └── settings/                         # Theme, font size, custom API/CORS URL & About Flutter Lab
 └── assets/
-    └── images/flutter-lab-light-logo.png # Flutter Lab brand logo
+    └── images/assets/images/flutter-lab-light-logo.png # Flutter Lab brand logo
 ```
 
 ---
@@ -174,7 +174,7 @@ Distributed under the **MIT License**. See `LICENSE.txt` for more information.
   <tr>
     <td align="center" bgcolor="#0F172A" style="padding: 12px 24px; border-radius: 12px;">
       <a href="https://flutter-lab.com">
-        <img src="flutter-lab-light-logo.png" alt="Flutter Lab" width="140" />
+        <img src="assets/images/flutter-lab-light-logo.png" alt="Flutter Lab" width="140" />
       </a>
     </td>
   </tr>
